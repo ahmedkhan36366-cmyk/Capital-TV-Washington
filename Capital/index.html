@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Global Pulse TV | News, Live & Programs</title>
+  <meta name="description" content="Global Pulse TV - placeholder news channel website template.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Breaking news ticker -->
+  <div class="ticker">
+    <span class="ticker-label">BREAKING</span>
+    <div class="ticker-track">
+      <div class="ticker-move">
+        <span>Replace this text with your breaking headline #1</span>
+        <span>Replace this text with your breaking headline #2</span>
+        <span>Replace this text with your breaking headline #3</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#home" class="logo">
+        <!-- <div class="logo-img" title="Add your logo here"></div> -->
+        <img src="logo.png" alt="logo">
+        <span>CAPITAL <b>TV</b></span>
+      </a>
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">&#9776;</button>
+      <nav class="nav" id="nav">
+        <a href="#home">Home</a>
+        <a href="#live">Live</a>
+        <a href="#news">News</a>
+        <a href="#programs">Programs</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <p class="eyebrow">Your trusted news channel</p>
+        <h1>Stay informed. Stay ahead.</h1>
+        <p>Breaking news, in-depth reports and live coverage, 24 hours a day. Replace this text with your own channel introduction.</p>
+        <div class="hero-btns">
+          <a href="#live" class="btn btn-primary">&#9654; Watch Live</a>
+          <a href="#news" class="btn btn-outline">Latest News</a>
+        </div>
+      </div>
+      <div class="hero-img placeholder" data-label="Hero image (1200x700)"></div>
+    </div>
+  </section>
+
+  <!-- Live -->
+  <section class="section dark" id="live">
+    <div class="container">
+      <h2 class="section-title">Live Stream <span class="live-dot">LIVE</span></h2>
+      <div class="live-grid">
+        <div class="player">
+          <!-- Replace the placeholder below with your stream, e.g. a YouTube iframe -->
+          <video controls autoplay muted loop playsinline preload="auto" style="width:100%; aspect-ratio:16/9; background:#000; display:block;">
+            <source src="https://www.capitaltvwashington.com/v1.mp4" type="video/mp4">
+            <!-- Your browser does not support the video tag. -->
+          </video>
+        
+        </div>
+        <aside class="up-next">
+          <h3>Up Next</h3>
+          <ul>
+            <li><time>06:00</time> Morning Briefing</li>
+            <li><time>09:00</time> World Report</li>
+            <li><time>12:00</time> Midday News</li>
+            <li><time>18:00</time> Prime Time Debate</li>
+            <li><time>21:00</time> Night Edition</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section class="section" id="news">
+    <div class="container">
+      <h2 class="section-title">Latest News</h2>
+      <div class="filters" id="filters">
+        <button class="chip active" data-cat="all">All</button>
+        <button class="chip" data-cat="local">Local</button>
+        <button class="chip" data-cat="world">World</button>
+        <button class="chip" data-cat="sports">Sports</button>
+        <button class="chip" data-cat="business">Business</button>
+      </div>
+      <div class="cards" id="cards">
+        <article class="card" data-cat="local">
+          <div class="placeholder" data-label="Image"></div>
+          <div class="card-body"><span class="tag">Local</span><h3>Sample headline for a local story goes here</h3><p>Short summary text. Replace it with your own article summary.</p><small>Today &middot; 5 min read</small></div>
+        </article>
+        <article class="card" data-cat="world">
+          <div class="placeholder" data-label="Image"></div>
+          <div class="card-body"><span class="tag">World</span><h3>Sample headline for a world story goes here</h3><p>Short summary text. Replace it with your own article summary.</p><small>Today &middot; 4 min read</small></div>
+        </article>
+        <article class="card" data-cat="sports">
+          <div class="placeholder" data-label="Image"></div>
+          <div class="card-body"><span class="tag">Sports</span><h3>Sample headline for a sports story goes here</h3><p>Short summary text. Replace it with your own article summary.</p><small>Yesterday &middot; 3 min read</small></div>
+        </article>
+        <article class="card" data-cat="business">
+          <div class="placeholder" data-label="Image"></div>
+          <div class="card-body"><span class="tag">Business</span><h3>Sample headline for a business story goes here</h3><p>Short summary text. Replace it with your own article summary.</p><small>Yesterday &middot; 6 min read</small></div>
+        </article>
+        <article class="card" data-cat="local">
+          <div class="placeholder" data-label="Image"></div>
+          <div class="card-body"><span class="tag">Local</span><h3>Another local headline placeholder</h3><p>Short summary text. Replace it with your own article summary.</p><small>2 days ago &middot; 4 min read</small></div>
+        </article>
+        <article class="card" data-cat="world">
+          <div class="placeholder" data-label="Image"></div>
+          <div class="card-body"><span class="tag">World</span><h3>Another world headline placeholder</h3><p>Short summary text. Replace it with your own article summary.</p><small>2 days ago &middot; 5 min read</small></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Programs -->
+  <section class="section alt" id="programs">
+    <div class="container">
+      <h2 class="section-title">Our Programs</h2>
+      <div class="programs">
+        <div class="program"><div class="icon">&#127908;</div><h3>Morning Briefing</h3><p>Start your day with the top stories.</p></div>
+        <div class="program"><div class="icon">&#127760;</div><h3>World Report</h3><p>Global news and analysis.</p></div>
+        <div class="program"><div class="icon">&#128172;</div><h3>Prime Time Debate</h3><p>Experts discuss the issues that matter.</p></div>
+        <div class="program"><div class="icon">&#127942;</div><h3>Sports Desk</h3><p>Scores, highlights and interviews.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="container about">
+      <div class="placeholder" data-label="About image"></div>
+      <div>
+        <h2 class="section-title left">About Us</h2>
+        <p>Write a short story about your channel here: who you are, what you cover and what your mission is. This is placeholder text and should be replaced with your own content.</p>
+        <ul class="stats">
+          <li><b>24/7</b><span>Live coverage</span></li>
+          <li><b>50+</b><span>Reporters</span></li>
+          <li><b>10M</b><span>Viewers</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section dark" id="contact">
+    <div class="container contact">
+      <div>
+        <h2 class="section-title left">Contact Us</h2>
+        <p>Have a news tip or a question? Send us a message.</p>
+        <p>&#128231; info@example.com<br>&#128222; +1 000 000 0000<br>&#128205; Your address here</p>
+      </div>
+      <form id="contactForm">
+        <input type="text" placeholder="Your name" required>
+        <input type="email" placeholder="Your email" required>
+        <textarea rows="4" placeholder="Your message" required></textarea>
+        <button class="btn btn-primary" type="submit">Send Message</button>
+        <p class="form-msg" id="formMsg"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Global Pulse TV. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
